@@ -1,0 +1,25 @@
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    - prefer_const_constructors
+    - avoid_print
+    - always_use_package_imports
+
+analyzer:
+  plugins:
+    - dart_code_metrics
+
+dart_code_metrics:
+  metrics:
+    cyclomatic-complexity: 20
+    lines-of-code: 100
+    number-of-parameters: 4
+    maximum-nesting-level: 5
+  rules:
+    - prefer_const_constructors: false
+    - newline-before-return
+    - no-equal-then-else
+    - prefer-trailing-comma
+  anti-patterns:
+    - long-method
